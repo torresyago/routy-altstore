@@ -25,7 +25,22 @@
           "NSMicrophoneUsageDescription": "Routy no graba sonido. iOS pide este permiso para que los avisos de voz suenen en modo manos libres por el coche o el intercomunicador del casco."
         }
       },
-      "versions": []
+      "versions": [
+        {
+          "version": "1.33",
+          "buildVersion": "34",
+          "date": "2026-11-22",
+          "localizedDescription": "• El resumen de voz dice también la batería que queda («Batería, 64 por ciento»), y lo mismo «Información de la ruta» con Siri.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.33/Routy-1.33.ipa",
+          "size": 1531836,
+          "minOSVersion": "27.2"
+        }
+      ],
+      "version": "1.33",
+      "versionDate": "2026-11-22",
+      "versionDescription": "• El resumen de voz dice también la batería que queda («Batería, 64 por ciento»), y lo mismo «Información de la ruta» con Siri.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.33/Routy-1.33.ipa",
+      "size": 1531836
     }
   ],
   "news": []
