@@ -1,0 +1,32 @@
+{
+  "name": "Routy",
+  "identifier": "com.yagotorres.routy.source",
+  "subtitle": "Fuente de Routy para AltStore y SideStore",
+  "sourceURL": "https://torresyago.github.io/routy-altstore/apps.json",
+  "iconURL": "https://torresyago.github.io/routy-altstore/icon.png",
+  "website": "https://torresyago.github.io/routy-altstore/",
+  "tintColor": "FF9500",
+  "apps": [
+    {
+      "name": "Routy",
+      "bundleIdentifier": "com.yagotorres.routy",
+      "developerName": "torresyago",
+      "subtitle": "Navegación offroad: andando, en bici o en moto.",
+      "localizedDescription": "Routy es una app de navegación offroad para iPhone.\n\n• Grabación de rutas con distancia, desnivel, velocidades y tiempo, también con la pantalla apagada.\n• Seguimiento de tracks GPX con flecha de dirección, distancia restante, siguiente waypoint y aviso al salirte del track.\n• Capas de mapa: ortofoto PNOA y Esri, topográficos IGN y OpenTopoMap, pistas CyclOSM y Waymarked Trails, con transparencia.\n• Mapas sin conexión.\n• Avisos de voz por Bluetooth (casco, coche) con resumen periódico.\n• Órdenes de Siri.\n• Copia de seguridad de ajustes y tracks en iCloud Drive.",
+      "iconURL": "https://torresyago.github.io/routy-altstore/icon.png",
+      "tintColor": "FF9500",
+      "category": "utilities",
+      "screenshotURLs": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Routy usa tu ubicación para mostrarte en el mapa, grabar tus rutas y seguir tracks.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Routy necesita tu ubicación en segundo plano para seguir grabando la ruta con la pantalla apagada.",
+          "NSMicrophoneUsageDescription": "Routy no graba sonido. iOS pide este permiso para que los avisos de voz suenen en modo manos libres por el coche o el intercomunicador del casco."
+        }
+      },
+      "versions": []
+    }
+  ],
+  "news": []
+}
