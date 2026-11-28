@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.34",
+          "buildVersion": "35",
+          "date": "2026-11-28",
+          "localizedDescription": "• Nuevo editor de rutas sobre el mapa satélite: «Crear ruta en el mapa» en Tracks o en el menú del mapa. Toca para poner el inicio, el final y los puntos de paso; mantén pulsado un punto para arrastrarlo.\n• La ruta va por pistas y sendas de OpenStreetMap (BRouter, con conexión) según el perfil: pistas y caminos, senderos de montaña, bici de montaña, moto o 4x4.\n• Tramos a mano (en línea recta) donde OSM no tiene camino, para un tramo o para toda la ruta. Toca la línea para añadir un punto de paso; deshacer, invertir y borrar.\n• La ruta se guarda como un track normal: se sigue con la flecha, se exporta como GPX y se ve en el mapa.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.34/Routy-1.34.ipa",
+          "size": 1631766,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.33",
           "buildVersion": "34",
           "date": "2026-11-22",
@@ -36,11 +45,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.33",
-      "versionDate": "2026-11-22",
-      "versionDescription": "• El resumen de voz dice también la batería que queda («Batería, 64 por ciento»), y lo mismo «Información de la ruta» con Siri.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.33/Routy-1.33.ipa",
-      "size": 1531836
+      "version": "1.34",
+      "versionDate": "2026-11-28",
+      "versionDescription": "• Nuevo editor de rutas sobre el mapa satélite: «Crear ruta en el mapa» en Tracks o en el menú del mapa. Toca para poner el inicio, el final y los puntos de paso; mantén pulsado un punto para arrastrarlo.\n• La ruta va por pistas y sendas de OpenStreetMap (BRouter, con conexión) según el perfil: pistas y caminos, senderos de montaña, bici de montaña, moto o 4x4.\n• Tramos a mano (en línea recta) donde OSM no tiene camino, para un tramo o para toda la ruta. Toca la línea para añadir un punto de paso; deshacer, invertir y borrar.\n• La ruta se guarda como un track normal: se sigue con la flecha, se exporta como GPX y se ve en el mapa.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.34/Routy-1.34.ipa",
+      "size": 1631766
     }
   ],
   "news": []
