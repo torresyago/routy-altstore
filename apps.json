@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.41",
+          "buildVersion": "42",
+          "date": "2026-12-12",
+          "localizedDescription": "• Autonomía también para e-bike: en Ajustes › Autonomía configuras la gasolina de la moto y la batería de la bici por separado. En bici, el panel de datos muestra la batería que queda y el menú del mapa tiene «He cargado la batería».",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.41/Routy-1.41.ipa",
+          "size": 1751144,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.37",
           "buildVersion": "38",
           "date": "2026-11-29",
@@ -63,11 +72,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.37",
-      "versionDate": "2026-11-29",
-      "versionDescription": "• Buscador en el editor de rutas: escribe un municipio o lugar y elígelo como destino. Si aún no hay puntos, la ruta sale desde tu posición, y se propone el nombre «Ruta a…».\n• Nueva capa «Relieve IGN (sombreado)»: el relieve del modelo digital del terreno del IGN, más fino que el de Esri y descargable para usar sin conexión (solo España).\n• Nuevas capas Thunderforest Outdoors y Tracestrack Topo, las mejores para offroad (pistas según su firmeza). Necesitan una clave gratuita que se pega en Ajustes › Capas; no permiten descargar zonas.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.37/Routy-1.37.ipa",
-      "size": 1650806
+      "version": "1.41",
+      "versionDate": "2026-12-12",
+      "versionDescription": "• Autonomía también para e-bike: en Ajustes › Autonomía configuras la gasolina de la moto y la batería de la bici por separado. En bici, el panel de datos muestra la batería que queda y el menú del mapa tiene «He cargado la batería».",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.41/Routy-1.41.ipa",
+      "size": 1751144
     }
   ],
   "news": []
