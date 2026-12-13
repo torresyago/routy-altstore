@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.42",
+          "buildVersion": "43",
+          "date": "2026-12-13",
+          "localizedDescription": "• Actividad en directo en la pantalla de bloqueo y en la Dynamic Island mientras grabas o sigues un track: distancia recorrida y restante, barra de avance por la ruta, siguiente waypoint, tiempo, velocidad y hora estimada de llegada. Se desactiva en Ajustes › Pantalla de bloqueo.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.42/Routy-1.42.ipa",
+          "size": 1824681,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.41",
           "buildVersion": "42",
           "date": "2026-12-12",
@@ -72,11 +81,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.41",
-      "versionDate": "2026-12-12",
-      "versionDescription": "• Autonomía también para e-bike: en Ajustes › Autonomía configuras la gasolina de la moto y la batería de la bici por separado. En bici, el panel de datos muestra la batería que queda y el menú del mapa tiene «He cargado la batería».",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.41/Routy-1.41.ipa",
-      "size": 1751144
+      "version": "1.42",
+      "versionDate": "2026-12-13",
+      "versionDescription": "• Actividad en directo en la pantalla de bloqueo y en la Dynamic Island mientras grabas o sigues un track: distancia recorrida y restante, barra de avance por la ruta, siguiente waypoint, tiempo, velocidad y hora estimada de llegada. Se desactiva en Ajustes › Pantalla de bloqueo.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.42/Routy-1.42.ipa",
+      "size": 1824681
     }
   ],
   "news": []
