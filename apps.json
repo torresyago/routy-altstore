@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.43",
+          "buildVersion": "44",
+          "date": "2026-12-16",
+          "localizedDescription": "• Al cambiar el tipo de actividad (moto, bici o andando), el icono de la actividad en directo cambia al momento en la pantalla de bloqueo y en la Dynamic Island, también si estás parado.\n• La actividad en directo ya no puede salir duplicada tras estar más de 15 minutos parado.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.43/Routy-1.43.ipa",
+          "size": 1825276,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.42",
           "buildVersion": "43",
           "date": "2026-12-13",
@@ -81,11 +90,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.42",
-      "versionDate": "2026-12-13",
-      "versionDescription": "• Actividad en directo en la pantalla de bloqueo y en la Dynamic Island mientras grabas o sigues un track: distancia recorrida y restante, barra de avance por la ruta, siguiente waypoint, tiempo, velocidad y hora estimada de llegada. Se desactiva en Ajustes › Pantalla de bloqueo.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.42/Routy-1.42.ipa",
-      "size": 1824681
+      "version": "1.43",
+      "versionDate": "2026-12-16",
+      "versionDescription": "• Al cambiar el tipo de actividad (moto, bici o andando), el icono de la actividad en directo cambia al momento en la pantalla de bloqueo y en la Dynamic Island, también si estás parado.\n• La actividad en directo ya no puede salir duplicada tras estar más de 15 minutos parado.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.43/Routy-1.43.ipa",
+      "size": 1825276
     }
   ],
   "news": []
