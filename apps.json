@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.44",
+          "buildVersion": "45",
+          "date": "2026-12-16",
+          "localizedDescription": "• Las capas mezcladas ya no parpadean ni desaparecen al hacer zoom (se notaba sobre todo en la ortofoto del IGN): mientras llega la imagen nítida se sigue viendo la anterior.\n• Las capas también se ven con el zoom al máximo; antes desaparecían todas al acercarse mucho.\n• Al abrir la app, el mapa recupera el zoom que tenías en vez de aparecer demasiado cerca.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.44/Routy-1.44.ipa",
+          "size": 1838024,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.43",
           "buildVersion": "44",
           "date": "2026-12-16",
@@ -90,11 +99,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.43",
+      "version": "1.44",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Al cambiar el tipo de actividad (moto, bici o andando), el icono de la actividad en directo cambia al momento en la pantalla de bloqueo y en la Dynamic Island, también si estás parado.\n• La actividad en directo ya no puede salir duplicada tras estar más de 15 minutos parado.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.43/Routy-1.43.ipa",
-      "size": 1825276
+      "versionDescription": "• Las capas mezcladas ya no parpadean ni desaparecen al hacer zoom (se notaba sobre todo en la ortofoto del IGN): mientras llega la imagen nítida se sigue viendo la anterior.\n• Las capas también se ven con el zoom al máximo; antes desaparecían todas al acercarse mucho.\n• Al abrir la app, el mapa recupera el zoom que tenías en vez de aparecer demasiado cerca.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.44/Routy-1.44.ipa",
+      "size": 1838024
     }
   ],
   "news": []
