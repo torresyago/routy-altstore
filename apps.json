@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.49",
+          "buildVersion": "50",
+          "date": "2026-12-17",
+          "localizedDescription": "• Crear ruta: botón para llevar el mapa a tu posición.\n• Crear ruta: elige si el punto que añades es el nuevo destino o un punto intermedio (se mete en la ruta sin cambiar el destino). Al tocar un punto puedes convertirlo en destino o en intermedio.\n• Puntos favoritos: mantén pulsado el mapa del editor para guardar uno. Salen como estrellas; tócalas o usa «…› Favoritos» para añadirlas a la ruta como destino, intermedio o inicio. Se renombran y borran deslizando en la lista.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.49/Routy-1.49.ipa",
+          "size": 1987316,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.48",
           "buildVersion": "49",
           "date": "2026-12-17",
@@ -126,11 +135,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.48",
+      "version": "1.49",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Al descargar mapas de una ruta o de la zona visible, arriba salen las capas que estás viendo en el mapa, ya marcadas; el resto queda en «Otras capas», por si quieres añadir alguna.\n• Si alguna capa visible no se puede descargar (OpenStreetMap, Thunderforest, Tracestrack o el mapa de Apple), se avisa en una línea.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.48/Routy-1.48.ipa",
-      "size": 1940768
+      "versionDescription": "• Crear ruta: botón para llevar el mapa a tu posición.\n• Crear ruta: elige si el punto que añades es el nuevo destino o un punto intermedio (se mete en la ruta sin cambiar el destino). Al tocar un punto puedes convertirlo en destino o en intermedio.\n• Puntos favoritos: mantén pulsado el mapa del editor para guardar uno. Salen como estrellas; tócalas o usa «…› Favoritos» para añadirlas a la ruta como destino, intermedio o inicio. Se renombran y borran deslizando en la lista.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.49/Routy-1.49.ipa",
+      "size": 1987316
     }
   ],
   "news": []
