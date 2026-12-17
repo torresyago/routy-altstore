@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.45",
+          "buildVersion": "46",
+          "date": "2026-12-17",
+          "localizedDescription": "• Al crear una ruta en el mapa se ve el mismo mapa que en la pantalla principal, con tus capas y mezclas, en vez del satélite sin nombres.\n• Botón de capas en el editor de rutas para cambiar el mapa ahí mismo: el del mapa principal, Apple híbrido o estándar (con los nombres de los pueblos), satélite o cualquier capa de Routy sola.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.45/Routy-1.45.ipa",
+          "size": 1844629,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.44",
           "buildVersion": "45",
           "date": "2026-12-16",
@@ -99,11 +108,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.44",
-      "versionDate": "2026-12-16",
-      "versionDescription": "• Las capas mezcladas ya no parpadean ni desaparecen al hacer zoom (se notaba sobre todo en la ortofoto del IGN): mientras llega la imagen nítida se sigue viendo la anterior.\n• Las capas también se ven con el zoom al máximo; antes desaparecían todas al acercarse mucho.\n• Al abrir la app, el mapa recupera el zoom que tenías en vez de aparecer demasiado cerca.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.44/Routy-1.44.ipa",
-      "size": 1838024
+      "version": "1.45",
+      "versionDate": "2026-12-17",
+      "versionDescription": "• Al crear una ruta en el mapa se ve el mismo mapa que en la pantalla principal, con tus capas y mezclas, en vez del satélite sin nombres.\n• Botón de capas en el editor de rutas para cambiar el mapa ahí mismo: el del mapa principal, Apple híbrido o estándar (con los nombres de los pueblos), satélite o cualquier capa de Routy sola.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.45/Routy-1.45.ipa",
+      "size": 1844629
     }
   ],
   "news": []
