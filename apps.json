@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.50",
+          "buildVersion": "51",
+          "date": "2026-12-17",
+          "localizedDescription": "• Routy junta en una sola versión todo lo de la 1.49 con la app del Apple Watch (de la 1.38) y la versión para Android.\n• El .ipa de AltStore/SideStore sigue sin la app del reloj, para que se instale con la cuenta gratuita, y conserva la actividad en directo. El reloj va en un .ipa aparte.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.50/Routy-1.50.ipa",
+          "size": 1982795,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.49",
           "buildVersion": "50",
           "date": "2026-12-17",
@@ -135,11 +144,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.49",
+      "version": "1.50",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Crear ruta: botón para llevar el mapa a tu posición.\n• Crear ruta: elige si el punto que añades es el nuevo destino o un punto intermedio (se mete en la ruta sin cambiar el destino). Al tocar un punto puedes convertirlo en destino o en intermedio.\n• Puntos favoritos: mantén pulsado el mapa del editor para guardar uno. Salen como estrellas; tócalas o usa «…› Favoritos» para añadirlas a la ruta como destino, intermedio o inicio. Se renombran y borran deslizando en la lista.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.49/Routy-1.49.ipa",
-      "size": 1987316
+      "versionDescription": "• Routy junta en una sola versión todo lo de la 1.49 con la app del Apple Watch (de la 1.38) y la versión para Android.\n• El .ipa de AltStore/SideStore sigue sin la app del reloj, para que se instale con la cuenta gratuita, y conserva la actividad en directo. El reloj va en un .ipa aparte.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.50/Routy-1.50.ipa",
+      "size": 1982795
     }
   ],
   "news": []
