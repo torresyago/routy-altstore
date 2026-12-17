@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.48",
+          "buildVersion": "49",
+          "date": "2026-12-17",
+          "localizedDescription": "• Al descargar mapas de una ruta o de la zona visible, arriba salen las capas que estás viendo en el mapa, ya marcadas; el resto queda en «Otras capas», por si quieres añadir alguna.\n• Si alguna capa visible no se puede descargar (OpenStreetMap, Thunderforest, Tracestrack o el mapa de Apple), se avisa en una línea.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.48/Routy-1.48.ipa",
+          "size": 1940768,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.46",
           "buildVersion": "47",
           "date": "2026-12-17",
@@ -117,11 +126,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.46",
+      "version": "1.48",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Nueva sección Ajustes › Mapas offline descargados: cada capa con mapas guardados en el iPhone muestra cuántas teselas y cuánto espacio ocupa, con el total al final.\n• Borra los mapas offline de una capa con la papelera o deslizando, o todos a la vez con «Borrar todos los mapas offline». Siempre pide confirmación y quita también esas capas de las zonas y rutas descargadas.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.46/Routy-1.46.ipa",
-      "size": 1847901
+      "versionDescription": "• Al descargar mapas de una ruta o de la zona visible, arriba salen las capas que estás viendo en el mapa, ya marcadas; el resto queda en «Otras capas», por si quieres añadir alguna.\n• Si alguna capa visible no se puede descargar (OpenStreetMap, Thunderforest, Tracestrack o el mapa de Apple), se avisa en una línea.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.48/Routy-1.48.ipa",
+      "size": 1940768
     }
   ],
   "news": []
