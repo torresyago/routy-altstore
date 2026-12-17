@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.46",
+          "buildVersion": "47",
+          "date": "2026-12-17",
+          "localizedDescription": "• Nueva sección Ajustes › Mapas offline descargados: cada capa con mapas guardados en el iPhone muestra cuántas teselas y cuánto espacio ocupa, con el total al final.\n• Borra los mapas offline de una capa con la papelera o deslizando, o todos a la vez con «Borrar todos los mapas offline». Siempre pide confirmación y quita también esas capas de las zonas y rutas descargadas.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.46/Routy-1.46.ipa",
+          "size": 1847901,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.45",
           "buildVersion": "46",
           "date": "2026-12-17",
@@ -108,11 +117,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.45",
+      "version": "1.46",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Al crear una ruta en el mapa se ve el mismo mapa que en la pantalla principal, con tus capas y mezclas, en vez del satélite sin nombres.\n• Botón de capas en el editor de rutas para cambiar el mapa ahí mismo: el del mapa principal, Apple híbrido o estándar (con los nombres de los pueblos), satélite o cualquier capa de Routy sola.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.45/Routy-1.45.ipa",
-      "size": 1844629
+      "versionDescription": "• Nueva sección Ajustes › Mapas offline descargados: cada capa con mapas guardados en el iPhone muestra cuántas teselas y cuánto espacio ocupa, con el total al final.\n• Borra los mapas offline de una capa con la papelera o deslizando, o todos a la vez con «Borrar todos los mapas offline». Siempre pide confirmación y quita también esas capas de las zonas y rutas descargadas.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.46/Routy-1.46.ipa",
+      "size": 1847901
     }
   ],
   "news": []
