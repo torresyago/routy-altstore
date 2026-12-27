@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.53",
+          "buildVersion": "54",
+          "date": "2026-12-27",
+          "localizedDescription": "• Los tramos por carretera se dibujan como una carretera: calzada oscura con línea blanca discontinua y bordes del color del track. Al crear una ruta ves también cuántos kilómetros van por carretera.\n• Tracks importados, grabados o de versiones anteriores: «Detectar carretera» en el detalle del track la busca en OpenStreetMap (necesita conexión).\n• Puntos favoritos en el mapa principal: mantén pulsado para añadir uno y tócalo para editarlo. Puedes cambiar nombre, categoría y posición, o borrarlo.\n• Añade o quita favoritos de una ruta mientras la editas, tocando la estrella o desde la lista. También en el editor de tracks, como waypoints.\n• «Editar ruta…» en el detalle: vuelve a abrir en el editor las rutas creadas desde esta versión para cambiar sus puntos.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.53/Routy-1.53.ipa",
+          "size": 2214698,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.52",
           "buildVersion": "53",
           "date": "2026-12-27",
@@ -153,11 +162,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.52",
+      "version": "1.53",
       "versionDate": "2026-12-27",
-      "versionDescription": "• El icono de moto enduro es ahora una moto de motocross, en toda la app, en la pantalla de bloqueo y en la Dynamic Island.\n• Nuevo botón de capas en el mapa: cambia el mapa base, pon o quita capas y ajusta su opacidad viendo el resultado al momento.\n• Categorías de waypoints editables: cambia nombre, icono, color y orden, añade las tuyas o borra las que no uses. En Ajustes › Categorías de waypoints y al editar un waypoint.\n• Avance de la descarga de mapas offline: porcentaje sobre el mapa y, al tocarlo, teselas, MB, velocidad, tiempo restante y capa en curso. Si fallan teselas o la cancelas, puedes continuar y solo se baja lo que falta.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.52/Routy-1.52.ipa",
-      "size": 2131539
+      "versionDescription": "• Los tramos por carretera se dibujan como una carretera: calzada oscura con línea blanca discontinua y bordes del color del track. Al crear una ruta ves también cuántos kilómetros van por carretera.\n• Tracks importados, grabados o de versiones anteriores: «Detectar carretera» en el detalle del track la busca en OpenStreetMap (necesita conexión).\n• Puntos favoritos en el mapa principal: mantén pulsado para añadir uno y tócalo para editarlo. Puedes cambiar nombre, categoría y posición, o borrarlo.\n• Añade o quita favoritos de una ruta mientras la editas, tocando la estrella o desde la lista. También en el editor de tracks, como waypoints.\n• «Editar ruta…» en el detalle: vuelve a abrir en el editor las rutas creadas desde esta versión para cambiar sus puntos.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.53/Routy-1.53.ipa",
+      "size": 2214698
     }
   ],
   "news": []
