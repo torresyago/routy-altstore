@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.52",
+          "buildVersion": "53",
+          "date": "2026-12-27",
+          "localizedDescription": "• El icono de moto enduro es ahora una moto de motocross, en toda la app, en la pantalla de bloqueo y en la Dynamic Island.\n• Nuevo botón de capas en el mapa: cambia el mapa base, pon o quita capas y ajusta su opacidad viendo el resultado al momento.\n• Categorías de waypoints editables: cambia nombre, icono, color y orden, añade las tuyas o borra las que no uses. En Ajustes › Categorías de waypoints y al editar un waypoint.\n• Avance de la descarga de mapas offline: porcentaje sobre el mapa y, al tocarlo, teselas, MB, velocidad, tiempo restante y capa en curso. Si fallan teselas o la cancelas, puedes continuar y solo se baja lo que falta.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.52/Routy-1.52.ipa",
+          "size": 2131539,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.50",
           "buildVersion": "51",
           "date": "2026-12-17",
@@ -144,11 +153,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.50",
-      "versionDate": "2026-12-17",
-      "versionDescription": "• Routy junta en una sola versión todo lo de la 1.49 con la app del Apple Watch (de la 1.38) y la versión para Android.\n• El .ipa de AltStore/SideStore sigue sin la app del reloj, para que se instale con la cuenta gratuita, y conserva la actividad en directo. El reloj va en un .ipa aparte.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.50/Routy-1.50.ipa",
-      "size": 1982795
+      "version": "1.52",
+      "versionDate": "2026-12-27",
+      "versionDescription": "• El icono de moto enduro es ahora una moto de motocross, en toda la app, en la pantalla de bloqueo y en la Dynamic Island.\n• Nuevo botón de capas en el mapa: cambia el mapa base, pon o quita capas y ajusta su opacidad viendo el resultado al momento.\n• Categorías de waypoints editables: cambia nombre, icono, color y orden, añade las tuyas o borra las que no uses. En Ajustes › Categorías de waypoints y al editar un waypoint.\n• Avance de la descarga de mapas offline: porcentaje sobre el mapa y, al tocarlo, teselas, MB, velocidad, tiempo restante y capa en curso. Si fallan teselas o la cancelas, puedes continuar y solo se baja lo que falta.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.52/Routy-1.52.ipa",
+      "size": 2131539
     }
   ],
   "news": []
