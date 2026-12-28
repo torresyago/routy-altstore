@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.54",
+          "buildVersion": "55",
+          "date": "2026-12-28",
+          "localizedDescription": "• Las flechas que marcan el sentido sobre los tracks son más grandes.\n• Aviso de voz si recorres el track que sigues en dirección contraria: «Atención. Vas en dirección contraria». La flecha se pone en rojo con el texto «Sentido contrario». Se puede quitar en Avisos de voz.\n• «Distancia» en el panel de datos: siguiendo un track sin grabar muestra los km que llevas desde su inicio (antes se quedaba en 0.00), y «–» si no grabas ni sigues nada.",
+          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.54/Routy-1.54.ipa",
+          "size": 2220501,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.53",
           "buildVersion": "54",
           "date": "2026-12-27",
@@ -162,11 +171,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.53",
-      "versionDate": "2026-12-27",
-      "versionDescription": "• Los tramos por carretera se dibujan como una carretera: calzada oscura con línea blanca discontinua y bordes del color del track. Al crear una ruta ves también cuántos kilómetros van por carretera.\n• Tracks importados, grabados o de versiones anteriores: «Detectar carretera» en el detalle del track la busca en OpenStreetMap (necesita conexión).\n• Puntos favoritos en el mapa principal: mantén pulsado para añadir uno y tócalo para editarlo. Puedes cambiar nombre, categoría y posición, o borrarlo.\n• Añade o quita favoritos de una ruta mientras la editas, tocando la estrella o desde la lista. También en el editor de tracks, como waypoints.\n• «Editar ruta…» en el detalle: vuelve a abrir en el editor las rutas creadas desde esta versión para cambiar sus puntos.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.53/Routy-1.53.ipa",
-      "size": 2214698
+      "version": "1.54",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Las flechas que marcan el sentido sobre los tracks son más grandes.\n• Aviso de voz si recorres el track que sigues en dirección contraria: «Atención. Vas en dirección contraria». La flecha se pone en rojo con el texto «Sentido contrario». Se puede quitar en Avisos de voz.\n• «Distancia» en el panel de datos: siguiendo un track sin grabar muestra los km que llevas desde su inicio (antes se quedaba en 0.00), y «–» si no grabas ni sigues nada.",
+      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.54/Routy-1.54.ipa",
+      "size": 2220501
     }
   ],
   "news": []
