@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.55",
+          "buildVersion": "56",
+          "date": "2026-12-28",
+          "localizedDescription": "• Corregido: al escribir la autonomía de la gasolina o de la batería, el teclado numérico no se cerraba y tapaba las pestañas. Ahora tiene un botón «Listo» y también se cierra al desplazar la lista.",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.55/Routy-1.55.ipa",
+          "size": 2224925,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.54",
           "buildVersion": "55",
           "date": "2026-12-28",
@@ -171,11 +180,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.54",
+      "version": "1.55",
       "versionDate": "2026-12-28",
-      "versionDescription": "• Las flechas que marcan el sentido sobre los tracks son más grandes.\n• Aviso de voz si recorres el track que sigues en dirección contraria: «Atención. Vas en dirección contraria». La flecha se pone en rojo con el texto «Sentido contrario». Se puede quitar en Avisos de voz.\n• «Distancia» en el panel de datos: siguiendo un track sin grabar muestra los km que llevas desde su inicio (antes se quedaba en 0.00), y «–» si no grabas ni sigues nada.",
-      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.54/Routy-1.54.ipa",
-      "size": 2220501
+      "versionDescription": "• Corregido: al escribir la autonomía de la gasolina o de la batería, el teclado numérico no se cerraba y tapaba las pestañas. Ahora tiene un botón «Listo» y también se cierra al desplazar la lista.",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.55/Routy-1.55.ipa",
+      "size": 2224925
     }
   ],
   "news": []
