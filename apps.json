@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.58",
+          "buildVersion": "59",
+          "date": "2026-12-28",
+          "localizedDescription": "• Se quita la prueba de batería del intercomunicador: iOS no deja que Routy lea la batería del Cardo. Routy ya no pide permiso de Bluetooth.",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.58/Routy-1.58.ipa",
+          "size": 2292014,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.57",
           "buildVersion": "58",
           "date": "2026-12-28",
@@ -198,11 +207,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.57",
+      "version": "1.58",
       "versionDate": "2026-12-28",
-      "versionDescription": "• Añade a favoritos cualquier waypoint o punto de un track: tócalo en el mapa y pulsa «Añadir a favoritos». Mantener pulsado para guardar un punto cualquiera funciona ahora también en el detalle del track y en su editor.\n• Añade un favorito o un waypoint escribiendo o pegando sus coordenadas: en el menú del mapa, «Añadir punto por coordenadas»; para un track, también en su detalle y en el editor. Valen los grados decimales de Google Maps y los grados, minutos y segundos.\n• Corregido: al mantener pulsado el mapa del editor de rutas para guardar un favorito, soltar el dedo ya no cuenta también como un toque.\n• Siguiendo un track sin grabar, «Distancia» cuenta los km que recorres de verdad, también fuera del track, en el panel y en la pantalla de bloqueo. Antes podía quedarse en 0.00 al salirte de la ruta.\n• Prueba nueva en Acerca de > Batería del intercomunicador: comprueba si tu Cardo deja que Routy lea su batería.",
-      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.57/Routy-1.57.ipa",
-      "size": 2316932
+      "versionDescription": "• Se quita la prueba de batería del intercomunicador: iOS no deja que Routy lea la batería del Cardo. Routy ya no pide permiso de Bluetooth.",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.58/Routy-1.58.ipa",
+      "size": 2292014
     }
   ],
   "news": []
