@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.56",
+          "buildVersion": "57",
+          "date": "2026-12-28",
+          "localizedDescription": "• El botón de mapas dice qué mapas tienen datos sin conexión en la ruta que sigues: toda la ruta, un porcentaje o nada. Sin ruta activa, marca los mapas que tienen datos guardados.\n• Desde esa misma lista puedes descargar mapas para la ruta que sigues: todos los que ves o uno en concreto.",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.56/Routy-1.56.ipa",
+          "size": 2249169,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.55",
           "buildVersion": "56",
           "date": "2026-12-28",
@@ -180,11 +189,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.55",
+      "version": "1.56",
       "versionDate": "2026-12-28",
-      "versionDescription": "• Corregido: al escribir la autonomía de la gasolina o de la batería, el teclado numérico no se cerraba y tapaba las pestañas. Ahora tiene un botón «Listo» y también se cierra al desplazar la lista.",
-      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.55/Routy-1.55.ipa",
-      "size": 2224925
+      "versionDescription": "• El botón de mapas dice qué mapas tienen datos sin conexión en la ruta que sigues: toda la ruta, un porcentaje o nada. Sin ruta activa, marca los mapas que tienen datos guardados.\n• Desde esa misma lista puedes descargar mapas para la ruta que sigues: todos los que ves o uno en concreto.",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.56/Routy-1.56.ipa",
+      "size": 2249169
     }
   ],
   "news": []
