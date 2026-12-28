@@ -2,9 +2,9 @@
   "name": "Routy",
   "identifier": "com.yagotorres.routy.source",
   "subtitle": "Fuente de Routy para SideStore",
-  "sourceURL": "https://torresyago.github.io/routy-altstore/apps.json",
-  "iconURL": "https://torresyago.github.io/routy-altstore/icon.png",
-  "website": "https://torresyago.github.io/routy-altstore/",
+  "sourceURL": "https://torresyago.github.io/routy-sidestore/apps.json",
+  "iconURL": "https://torresyago.github.io/routy-sidestore/icon.png",
+  "website": "https://torresyago.github.io/routy-sidestore/",
   "tintColor": "FF9500",
   "apps": [
     {
@@ -13,7 +13,7 @@
       "developerName": "torresyago",
       "subtitle": "Navegación offroad: andando, en bici o en moto.",
       "localizedDescription": "Routy es una app de navegación offroad para iPhone.\n\n• Grabación de rutas con distancia, desnivel, velocidades y tiempo, también con la pantalla apagada.\n• Seguimiento de tracks GPX con flecha de dirección, distancia restante, siguiente waypoint y aviso al salirte del track.\n• Capas de mapa: ortofoto PNOA y Esri, topográficos IGN y OpenTopoMap, pistas CyclOSM y Waymarked Trails, con transparencia.\n• Mapas sin conexión.\n• Avisos de voz por Bluetooth (casco, coche) con resumen periódico.\n• Órdenes de Siri.\n• Copia de seguridad de ajustes y tracks en iCloud Drive.",
-      "iconURL": "https://torresyago.github.io/routy-altstore/icon.png",
+      "iconURL": "https://torresyago.github.io/routy-sidestore/icon.png",
       "tintColor": "FF9500",
       "category": "utilities",
       "screenshotURLs": [],
@@ -31,7 +31,7 @@
           "buildVersion": "55",
           "date": "2026-12-28",
           "localizedDescription": "• Las flechas que marcan el sentido sobre los tracks son más grandes.\n• Aviso de voz si recorres el track que sigues en dirección contraria: «Atención. Vas en dirección contraria». La flecha se pone en rojo con el texto «Sentido contrario». Se puede quitar en Avisos de voz.\n• «Distancia» en el panel de datos: siguiendo un track sin grabar muestra los km que llevas desde su inicio (antes se quedaba en 0.00), y «–» si no grabas ni sigues nada.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.54/Routy-1.54.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.54/Routy-1.54.ipa",
           "size": 2220501,
           "minOSVersion": "27.2"
         },
@@ -40,7 +40,7 @@
           "buildVersion": "54",
           "date": "2026-12-27",
           "localizedDescription": "• Los tramos por carretera se dibujan como una carretera: calzada oscura con línea blanca discontinua y bordes del color del track. Al crear una ruta ves también cuántos kilómetros van por carretera.\n• Tracks importados, grabados o de versiones anteriores: «Detectar carretera» en el detalle del track la busca en OpenStreetMap (necesita conexión).\n• Puntos favoritos en el mapa principal: mantén pulsado para añadir uno y tócalo para editarlo. Puedes cambiar nombre, categoría y posición, o borrarlo.\n• Añade o quita favoritos de una ruta mientras la editas, tocando la estrella o desde la lista. También en el editor de tracks, como waypoints.\n• «Editar ruta…» en el detalle: vuelve a abrir en el editor las rutas creadas desde esta versión para cambiar sus puntos.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.53/Routy-1.53.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.53/Routy-1.53.ipa",
           "size": 2214698,
           "minOSVersion": "27.2"
         },
@@ -49,7 +49,7 @@
           "buildVersion": "53",
           "date": "2026-12-27",
           "localizedDescription": "• El icono de moto enduro es ahora una moto de motocross, en toda la app, en la pantalla de bloqueo y en la Dynamic Island.\n• Nuevo botón de capas en el mapa: cambia el mapa base, pon o quita capas y ajusta su opacidad viendo el resultado al momento.\n• Categorías de waypoints editables: cambia nombre, icono, color y orden, añade las tuyas o borra las que no uses. En Ajustes › Categorías de waypoints y al editar un waypoint.\n• Avance de la descarga de mapas offline: porcentaje sobre el mapa y, al tocarlo, teselas, MB, velocidad, tiempo restante y capa en curso. Si fallan teselas o la cancelas, puedes continuar y solo se baja lo que falta.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.52/Routy-1.52.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.52/Routy-1.52.ipa",
           "size": 2131539,
           "minOSVersion": "27.2"
         },
@@ -58,7 +58,7 @@
           "buildVersion": "51",
           "date": "2026-12-17",
           "localizedDescription": "• Routy junta en una sola versión todo lo de la 1.49 con la app del Apple Watch (de la 1.38) y la versión para Android.\n• El .ipa de AltStore/SideStore sigue sin la app del reloj, para que se instale con la cuenta gratuita, y conserva la actividad en directo. El reloj va en un .ipa aparte.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.50/Routy-1.50.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.50/Routy-1.50.ipa",
           "size": 1982795,
           "minOSVersion": "27.2"
         },
@@ -67,7 +67,7 @@
           "buildVersion": "50",
           "date": "2026-12-17",
           "localizedDescription": "• Crear ruta: botón para llevar el mapa a tu posición.\n• Crear ruta: elige si el punto que añades es el nuevo destino o un punto intermedio (se mete en la ruta sin cambiar el destino). Al tocar un punto puedes convertirlo en destino o en intermedio.\n• Puntos favoritos: mantén pulsado el mapa del editor para guardar uno. Salen como estrellas; tócalas o usa «…› Favoritos» para añadirlas a la ruta como destino, intermedio o inicio. Se renombran y borran deslizando en la lista.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.49/Routy-1.49.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.49/Routy-1.49.ipa",
           "size": 1987316,
           "minOSVersion": "27.2"
         },
@@ -76,7 +76,7 @@
           "buildVersion": "49",
           "date": "2026-12-17",
           "localizedDescription": "• Al descargar mapas de una ruta o de la zona visible, arriba salen las capas que estás viendo en el mapa, ya marcadas; el resto queda en «Otras capas», por si quieres añadir alguna.\n• Si alguna capa visible no se puede descargar (OpenStreetMap, Thunderforest, Tracestrack o el mapa de Apple), se avisa en una línea.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.48/Routy-1.48.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.48/Routy-1.48.ipa",
           "size": 1940768,
           "minOSVersion": "27.2"
         },
@@ -85,7 +85,7 @@
           "buildVersion": "47",
           "date": "2026-12-17",
           "localizedDescription": "• Nueva sección Ajustes › Mapas offline descargados: cada capa con mapas guardados en el iPhone muestra cuántas teselas y cuánto espacio ocupa, con el total al final.\n• Borra los mapas offline de una capa con la papelera o deslizando, o todos a la vez con «Borrar todos los mapas offline». Siempre pide confirmación y quita también esas capas de las zonas y rutas descargadas.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.46/Routy-1.46.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.46/Routy-1.46.ipa",
           "size": 1847901,
           "minOSVersion": "27.2"
         },
@@ -94,7 +94,7 @@
           "buildVersion": "46",
           "date": "2026-12-17",
           "localizedDescription": "• Al crear una ruta en el mapa se ve el mismo mapa que en la pantalla principal, con tus capas y mezclas, en vez del satélite sin nombres.\n• Botón de capas en el editor de rutas para cambiar el mapa ahí mismo: el del mapa principal, Apple híbrido o estándar (con los nombres de los pueblos), satélite o cualquier capa de Routy sola.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.45/Routy-1.45.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.45/Routy-1.45.ipa",
           "size": 1844629,
           "minOSVersion": "27.2"
         },
@@ -103,7 +103,7 @@
           "buildVersion": "45",
           "date": "2026-12-16",
           "localizedDescription": "• Las capas mezcladas ya no parpadean ni desaparecen al hacer zoom (se notaba sobre todo en la ortofoto del IGN): mientras llega la imagen nítida se sigue viendo la anterior.\n• Las capas también se ven con el zoom al máximo; antes desaparecían todas al acercarse mucho.\n• Al abrir la app, el mapa recupera el zoom que tenías en vez de aparecer demasiado cerca.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.44/Routy-1.44.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.44/Routy-1.44.ipa",
           "size": 1838024,
           "minOSVersion": "27.2"
         },
@@ -112,7 +112,7 @@
           "buildVersion": "44",
           "date": "2026-12-16",
           "localizedDescription": "• Al cambiar el tipo de actividad (moto, bici o andando), el icono de la actividad en directo cambia al momento en la pantalla de bloqueo y en la Dynamic Island, también si estás parado.\n• La actividad en directo ya no puede salir duplicada tras estar más de 15 minutos parado.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.43/Routy-1.43.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.43/Routy-1.43.ipa",
           "size": 1825276,
           "minOSVersion": "27.2"
         },
@@ -121,7 +121,7 @@
           "buildVersion": "43",
           "date": "2026-12-13",
           "localizedDescription": "• Actividad en directo en la pantalla de bloqueo y en la Dynamic Island mientras grabas o sigues un track: distancia recorrida y restante, barra de avance por la ruta, siguiente waypoint, tiempo, velocidad y hora estimada de llegada. Se desactiva en Ajustes › Pantalla de bloqueo.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.42/Routy-1.42.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.42/Routy-1.42.ipa",
           "size": 1824681,
           "minOSVersion": "27.2"
         },
@@ -130,7 +130,7 @@
           "buildVersion": "42",
           "date": "2026-12-12",
           "localizedDescription": "• Autonomía también para e-bike: en Ajustes › Autonomía configuras la gasolina de la moto y la batería de la bici por separado. En bici, el panel de datos muestra la batería que queda y el menú del mapa tiene «He cargado la batería».",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.41/Routy-1.41.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.41/Routy-1.41.ipa",
           "size": 1751144,
           "minOSVersion": "27.2"
         },
@@ -139,7 +139,7 @@
           "buildVersion": "38",
           "date": "2026-11-29",
           "localizedDescription": "• Buscador en el editor de rutas: escribe un municipio o lugar y elígelo como destino. Si aún no hay puntos, la ruta sale desde tu posición, y se propone el nombre «Ruta a…».\n• Nueva capa «Relieve IGN (sombreado)»: el relieve del modelo digital del terreno del IGN, más fino que el de Esri y descargable para usar sin conexión (solo España).\n• Nuevas capas Thunderforest Outdoors y Tracestrack Topo, las mejores para offroad (pistas según su firmeza). Necesitan una clave gratuita que se pega en Ajustes › Capas; no permiten descargar zonas.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.37/Routy-1.37.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.37/Routy-1.37.ipa",
           "size": 1650806,
           "minOSVersion": "27.2"
         },
@@ -148,7 +148,7 @@
           "buildVersion": "37",
           "date": "2026-11-28",
           "localizedDescription": "• Nuevo ajuste «Actividad por defecto» (Ajustes › Actividad), de fábrica moto enduro: Routy se abre siempre con ella y la usa para grabar y para los GPX importados sin tipo.\n• Para una salida concreta se sigue cambiando en el menú del mapa.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.36/Routy-1.36.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.36/Routy-1.36.ipa",
           "size": 1635622,
           "minOSVersion": "27.2"
         },
@@ -157,7 +157,7 @@
           "buildVersion": "35",
           "date": "2026-11-28",
           "localizedDescription": "• Nuevo editor de rutas sobre el mapa satélite: «Crear ruta en el mapa» en Tracks o en el menú del mapa. Toca para poner el inicio, el final y los puntos de paso; mantén pulsado un punto para arrastrarlo.\n• La ruta va por pistas y sendas de OpenStreetMap (BRouter, con conexión) según el perfil: pistas y caminos, senderos de montaña, bici de montaña, moto o 4x4.\n• Tramos a mano (en línea recta) donde OSM no tiene camino, para un tramo o para toda la ruta. Toca la línea para añadir un punto de paso; deshacer, invertir y borrar.\n• La ruta se guarda como un track normal: se sigue con la flecha, se exporta como GPX y se ve en el mapa.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.34/Routy-1.34.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.34/Routy-1.34.ipa",
           "size": 1631766,
           "minOSVersion": "27.2"
         },
@@ -166,7 +166,7 @@
           "buildVersion": "34",
           "date": "2026-11-22",
           "localizedDescription": "• El resumen de voz dice también la batería que queda («Batería, 64 por ciento»), y lo mismo «Información de la ruta» con Siri.",
-          "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.33/Routy-1.33.ipa",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.33/Routy-1.33.ipa",
           "size": 1531836,
           "minOSVersion": "27.2"
         }
@@ -174,7 +174,7 @@
       "version": "1.54",
       "versionDate": "2026-12-28",
       "versionDescription": "• Las flechas que marcan el sentido sobre los tracks son más grandes.\n• Aviso de voz si recorres el track que sigues en dirección contraria: «Atención. Vas en dirección contraria». La flecha se pone en rojo con el texto «Sentido contrario». Se puede quitar en Avisos de voz.\n• «Distancia» en el panel de datos: siguiendo un track sin grabar muestra los km que llevas desde su inicio (antes se quedaba en 0.00), y «–» si no grabas ni sigues nada.",
-      "downloadURL": "https://github.com/torresyago/routy-altstore/releases/download/v1.54/Routy-1.54.ipa",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.54/Routy-1.54.ipa",
       "size": 2220501
     }
   ],

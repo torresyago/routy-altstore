@@ -5,5 +5,5 @@ Fuente de SideStore con las versiones publicadas de **Routy**, una app de navega
 **Añadir la fuente** en SideStore › Sources › «+»:
 
 ```
-https://torresyago.github.io/routy-altstore/apps.json
+https://torresyago.github.io/routy-sidestore/apps.json
 ```
