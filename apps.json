@@ -1,7 +1,7 @@
 {
   "name": "Routy",
   "identifier": "com.yagotorres.routy.source",
-  "subtitle": "Fuente de Routy para AltStore y SideStore",
+  "subtitle": "Fuente de Routy para SideStore",
   "sourceURL": "https://torresyago.github.io/routy-altstore/apps.json",
   "iconURL": "https://torresyago.github.io/routy-altstore/icon.png",
   "website": "https://torresyago.github.io/routy-altstore/",
