@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.62",
+          "buildVersion": "62",
+          "date": "2026-12-31",
+          "localizedDescription": "• Horario de las gasolineras: el oficial del Ministerio en España y, fuera, el de OpenStreetMap si consta. Se ve al buscarlas en la ruta y en la ficha del waypoint, también sin conexión.\n• La búsqueda añade las gasolineras del Ministerio que faltan en OpenStreetMap, y funciona con ellas si los mapas no responden.\n• «Detectar carretera» ya no falla en rutas largas cuando los servidores de OpenStreetMap están ocupados: sigue con otro servidor (BRouter), espera si hace falta y, si hay que reintentar, continúa por donde se quedó.\n• Para las gasolineras que ya tenías guardadas: abre su ficha y pulsa «Buscar horario», o entra en «Buscar gasolineras en la ruta» y guarda para ponerlas todas al día.",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.62/Routy-1.62.ipa",
+          "size": 2406851,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.60",
           "buildVersion": "60",
           "date": "2026-12-31",
@@ -216,11 +225,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.60",
+      "version": "1.62",
       "versionDate": "2026-12-31",
-      "versionDescription": "• Nuevo botón «Buscar gasolineras en la ruta»: muestra en el mapa las que hay a lo largo de todo el recorrido (hasta 500 m, 1, 2 o 5 km) y tocándolas eliges cuáles son waypoints. Está en el detalle del track, en el menú del mapa si sigues un track y en el editor de rutas.\n• El aviso de voz de una gasolinera apartada de la ruta suena al pasar por el punto más cercano a ella. Antes solo sonaba si te acercabas a la propia gasolinera.\n• «Detectar carretera» prueba con un segundo servidor de OpenStreetMap si el primero no responde.",
-      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.60/Routy-1.60.ipa",
-      "size": 2357870
+      "versionDescription": "• Horario de las gasolineras: el oficial del Ministerio en España y, fuera, el de OpenStreetMap si consta. Se ve al buscarlas en la ruta y en la ficha del waypoint, también sin conexión.\n• La búsqueda añade las gasolineras del Ministerio que faltan en OpenStreetMap, y funciona con ellas si los mapas no responden.\n• «Detectar carretera» ya no falla en rutas largas cuando los servidores de OpenStreetMap están ocupados: sigue con otro servidor (BRouter), espera si hace falta y, si hay que reintentar, continúa por donde se quedó.\n• Para las gasolineras que ya tenías guardadas: abre su ficha y pulsa «Buscar horario», o entra en «Buscar gasolineras en la ruta» y guarda para ponerlas todas al día.",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.62/Routy-1.62.ipa",
+      "size": 2406851
     }
   ],
   "news": []
