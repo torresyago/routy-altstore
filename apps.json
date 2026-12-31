@@ -27,6 +27,15 @@
       },
       "versions": [
         {
+          "version": "1.60",
+          "buildVersion": "60",
+          "date": "2026-12-31",
+          "localizedDescription": "• Nuevo botón «Buscar gasolineras en la ruta»: muestra en el mapa las que hay a lo largo de todo el recorrido (hasta 500 m, 1, 2 o 5 km) y tocándolas eliges cuáles son waypoints. Está en el detalle del track, en el menú del mapa si sigues un track y en el editor de rutas.\n• El aviso de voz de una gasolinera apartada de la ruta suena al pasar por el punto más cercano a ella. Antes solo sonaba si te acercabas a la propia gasolinera.\n• «Detectar carretera» prueba con un segundo servidor de OpenStreetMap si el primero no responde.",
+          "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.60/Routy-1.60.ipa",
+          "size": 2357870,
+          "minOSVersion": "27.2"
+        },
+        {
           "version": "1.58",
           "buildVersion": "59",
           "date": "2026-12-28",
@@ -207,11 +216,11 @@
           "minOSVersion": "27.2"
         }
       ],
-      "version": "1.58",
-      "versionDate": "2026-12-28",
-      "versionDescription": "• Se quita la prueba de batería del intercomunicador: iOS no deja que Routy lea la batería del Cardo. Routy ya no pide permiso de Bluetooth.",
-      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.58/Routy-1.58.ipa",
-      "size": 2292014
+      "version": "1.60",
+      "versionDate": "2026-12-31",
+      "versionDescription": "• Nuevo botón «Buscar gasolineras en la ruta»: muestra en el mapa las que hay a lo largo de todo el recorrido (hasta 500 m, 1, 2 o 5 km) y tocándolas eliges cuáles son waypoints. Está en el detalle del track, en el menú del mapa si sigues un track y en el editor de rutas.\n• El aviso de voz de una gasolinera apartada de la ruta suena al pasar por el punto más cercano a ella. Antes solo sonaba si te acercabas a la propia gasolinera.\n• «Detectar carretera» prueba con un segundo servidor de OpenStreetMap si el primero no responde.",
+      "downloadURL": "https://github.com/torresyago/routy-sidestore/releases/download/v1.60/Routy-1.60.ipa",
+      "size": 2357870
     }
   ],
   "news": []
